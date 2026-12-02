@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: >-
+  Preserved historical project, scientifically audited and not publication-ready. Estimates are
+  associations, not validated causal effects. Read docs/SCIENTIFIC_LIMITATIONS.md before citing.
+type: software
+title: "Inflation and Interest Rate Dynamics (historical project)"
+authors:
+  - family-names: Rashed
+    given-names: Maha
+repository-code: "https://github.com/maharashed-r/inflation_interest_project"
+abstract: >-
+  ARDL and error-correction analysis of inflation and the federal funds rate using United States
+  series from FRED. No version has been tagged; cite a commit.
